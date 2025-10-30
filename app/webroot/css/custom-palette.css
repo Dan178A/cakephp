@@ -1,0 +1,299 @@
+/**
+ * Paleta de Colores Personalizada - Sistema DonAcción
+ * 
+ * Este archivo define la paleta de colores y estilos personalizados para el sistema
+ * de gestión de donaciones. Incluye variables CSS, clases de utilidad y componentes
+ * reutilizables que mantienen la consistencia visual en toda la aplicación.
+ * 
+ * Paleta principal:
+ * - Escala de grises: Para fondos, textos y elementos neutros
+ * - Colores semánticos: Para estados, alertas y acciones específicas
+ * - Botones personalizados: Para acciones principales del sistema
+ * - Utilidades: Sombras, transiciones y elementos destacados
+ * 
+ * @author Sistema DonAcción
+ * @version 2.0
+ */
+
+/* ========================================
+   VARIABLES CSS - ESCALA DE GRISES
+   ======================================== */
+
+:root {
+    /* Escala de grises personalizada - del más claro al más oscuro */
+    --donacion-white-50: #ffffff;      /* Fondo blanco puro */
+    --donacion-white-100: #efefef;     /* Fondo muy claro */
+    --donacion-white-200: #dcdcdc;     /* Bordes suaves */
+    --donacion-white-300: #bdbdbd;     /* Elementos deshabilitados */
+    --donacion-white-400: #989898;     /* Texto secundario */
+    --donacion-white-500: #7c7c7c;     /* Texto normal */
+    --donacion-white-600: #656565;     /* Texto importante */
+    --donacion-white-700: #525252;     /* Encabezados */
+    --donacion-white-800: #464646;     /* Texto principal */
+    --donacion-white-900: #3d3d3d;     /* Texto muy oscuro */
+    --donacion-white-950: #292929;     /* Texto máximo contraste */
+}
+
+/* ========================================
+   CLASES DE FONDO
+   ======================================== */
+
+/* Fondos claros - para contenido principal */
+.bg-donacion-50 { 
+    background-color: var(--donacion-white-50) !important; 
+}
+
+.bg-donacion-100 { 
+    background-color: var(--donacion-white-100) !important; 
+}
+
+.bg-donacion-200 { 
+    background-color: var(--donacion-white-200) !important; 
+}
+
+.bg-donacion-300 { 
+    background-color: var(--donacion-white-300) !important; 
+}
+
+/* Fondos medios - para secciones destacadas */
+.bg-donacion-400 { 
+    background-color: var(--donacion-white-400) !important; 
+    color: var(--donacion-white-50);
+}
+
+.bg-donacion-500 { 
+    background-color: var(--donacion-white-500) !important; 
+    color: var(--donacion-white-50);
+}
+
+.bg-donacion-600 { 
+    background-color: var(--donacion-white-600) !important; 
+    color: var(--donacion-white-50);
+}
+
+/* Fondos oscuros - para encabezados y navegación */
+.bg-donacion-700 { 
+    background-color: var(--donacion-white-700) !important; 
+    color: var(--donacion-white-50);
+}
+
+.bg-donacion-800 { 
+    background-color: var(--donacion-white-800) !important; 
+    color: var(--donacion-white-50);
+}
+
+.bg-donacion-900 { 
+    background-color: var(--donacion-white-900) !important; 
+    color: var(--donacion-white-50);
+}
+
+.bg-donacion-950 { 
+    background-color: var(--donacion-white-950) !important; 
+    color: var(--donacion-white-50);
+}
+
+/* ========================================
+   CLASES DE TEXTO
+   ======================================== */
+
+/* Textos claros - para fondos oscuros */
+.text-donacion-50 { 
+    color: var(--donacion-white-50) !important; 
+}
+
+.text-donacion-100 { 
+    color: var(--donacion-white-100) !important; 
+}
+
+.text-donacion-200 { 
+    color: var(--donacion-white-200) !important; 
+}
+
+.text-donacion-300 { 
+    color: var(--donacion-white-300) !important; 
+}
+
+/* Textos medios - para información secundaria */
+.text-donacion-400 { 
+    color: var(--donacion-white-400) !important; 
+}
+
+.text-donacion-500 { 
+    color: var(--donacion-white-500) !important; 
+}
+
+.text-donacion-600 { 
+    color: var(--donacion-white-600) !important; 
+}
+
+/* Textos oscuros - para contenido principal */
+.text-donacion-700 { 
+    color: var(--donacion-white-700) !important; 
+}
+
+.text-donacion-800 { 
+    color: var(--donacion-white-800) !important; 
+}
+
+.text-donacion-900 { 
+    color: var(--donacion-white-900) !important; 
+}
+
+.text-donacion-950 { 
+    color: var(--donacion-white-950) !important; 
+}
+
+/* ========================================
+   CLASES DE BORDE
+   ======================================== */
+
+/* Bordes para separación visual */
+.border-donacion-50 { 
+    border-color: var(--donacion-white-50) !important; 
+}
+
+.border-donacion-100 { 
+    border-color: var(--donacion-white-100) !important; 
+}
+
+.border-donacion-200 { 
+    border-color: var(--donacion-white-200) !important; 
+}
+
+.border-donacion-300 { 
+    border-color: var(--donacion-white-300) !important; 
+}
+
+.border-donacion-400 { 
+    border-color: var(--donacion-white-400) !important; 
+}
+
+.border-donacion-500 { 
+    border-color: var(--donacion-white-500) !important; 
+}
+
+.border-donacion-600 { 
+    border-color: var(--donacion-white-600) !important; 
+}
+
+.border-donacion-700 { 
+    border-color: var(--donacion-white-700) !important; 
+}
+
+.border-donacion-800 { 
+    border-color: var(--donacion-white-800) !important; 
+}
+
+.border-donacion-900 { 
+    border-color: var(--donacion-white-900) !important; 
+}
+
+.border-donacion-950 { 
+    border-color: var(--donacion-white-950) !important; 
+}
+
+/* ========================================
+   BOTONES PERSONALIZADOS
+   ======================================== */
+
+/* Botón principal con borde (outline) */
+.btn-outline-donacion {
+    color: var(--donacion-white-100);
+    border-color: var(--donacion-white-600);
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-donacion:hover {
+    background-color: var(--donacion-white-100);
+    color: var(--donacion-white-950);
+    border-color: var(--donacion-white-100);
+    transform: translateY(-1px);
+}
+
+.btn-outline-donacion:focus {
+    box-shadow: 0 0 0 0.25rem rgba(239, 239, 239, 0.25);
+}
+
+/* Botón sólido personalizado */
+.btn-donacion-solid {
+    background-color: var(--donacion-white-700);
+    border-color: var(--donacion-white-700);
+    color: var(--donacion-white-50);
+    font-weight: 500;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-donacion-solid:hover {
+    background-color: var(--donacion-white-800);
+    border-color: var(--donacion-white-800);
+    color: var(--donacion-white-50);
+    transform: translateY(-1px);
+}
+
+/* ========================================
+   UTILIDADES AVANZADAS
+   ======================================== */
+
+/* Sombras personalizadas para profundidad visual */
+.shadow-donacion {
+    box-shadow: 0 0.5rem 1rem rgba(41, 41, 41, 0.15) !important;
+}
+
+.shadow-donacion-lg {
+    box-shadow: 0 1rem 3rem rgba(41, 41, 41, 0.175) !important;
+}
+
+.shadow-donacion-sm {
+    box-shadow: 0 0.125rem 0.25rem rgba(41, 41, 41, 0.075) !important;
+}
+
+/* Transiciones suaves para interacciones */
+.transition-donacion {
+    transition: all 0.3s ease-in-out;
+}
+
+.transition-donacion-fast {
+    transition: all 0.15s ease-in-out;
+}
+
+.transition-donacion-slow {
+    transition: all 0.6s ease-in-out;
+}
+
+/* Elementos destacados y alertas */
+.highlight-donacion {
+    background-color: rgba(255, 243, 205, 0.8);
+    border-left: 4px solid #ffc107;
+    padding: 0.75rem 1rem;
+    margin: 0.5rem 0;
+    border-radius: 0.25rem;
+}
+
+/* Contenedores especiales */
+.card-donacion {
+    border: 1px solid var(--donacion-white-200);
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    background-color: var(--donacion-white-50);
+    box-shadow: 0 0.125rem 0.25rem rgba(41, 41, 41, 0.075);
+}
+
+.card-donacion:hover {
+    box-shadow: 0 0.5rem 1rem rgba(41, 41, 41, 0.15);
+    transform: translateY(-2px);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Separadores visuales */
+.divider-donacion {
+    height: 1px;
+    background-color: var(--donacion-white-200);
+    margin: 1.5rem 0;
+}
+
+.divider-donacion-thick {
+    height: 3px;
+    background-color: var(--donacion-white-300);
+    margin: 2rem 0;
+}
